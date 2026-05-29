@@ -1,0 +1,5 @@
+interface:
+  display_name: "PE/VC Investor Report"
+  short_description: "Draft PE/VC quarterly company updates."
+  default_prompt: "Use $pe-vc-investor-report to research a portfolio company and draft a fund quarterly operating update."
+
