@@ -9,7 +9,7 @@ description: Research and draft PE/VC fund quarterly portfolio-company operating
 
 Use this skill to turn a portfolio company's internal materials plus public information into one polished Chinese paragraph for a fund quarterly report or investor report.
 
-Default deliverable: a single "公司经营情况描述" paragraph beginning with "报告期内，公司..." unless the user asks for sources, audit notes, or a different format.
+Default deliverable: a single "公司经营情况描述" paragraph unless the user asks for sources, audit notes, or a different format. For mature portfolio tracking, the paragraph can begin with "报告期内，公司..."; for recently invested projects or first-time entries, prefer a company-profile opening such as "公司是一家..."、"公司定位于..."、"公司聚焦...".
 
 ## Inputs To Collect
 
@@ -79,11 +79,16 @@ Before drafting, read `references/writing-standard.md` and apply it as the detai
 
 Draft in this order:
 
-1. Identify the strongest report-period operating facts.
-2. Remove facts blocked by confidentiality, finance/capital-markets, negativity, or weak date support.
-3. Organize facts into a one-paragraph progression: core product/technology progress, customer/market/ecosystem progress, public qualification or honor if useful, then future action.
-4. Convert technical details into business meaning for non-specialist LP/investor readers.
-5. Run a final quality check for period accuracy, sensitive disclosure, prohibited financial/capital information, hype language, and sentence/ punctuation continuity.
+1. Identify the project type:
+   - Mature portfolio tracking: prioritize report-period operating progress.
+   - Recently invested project / first-time entry: write a compact company profile that explains what the company does, what product/technology/platform capability exists, applicable scenarios, current stage, and next actions. Do not force a quarterly-progress chronology.
+2. Identify the strongest report-period operating facts, and for first-time entries identify essential non-quarterly background facts that help explain the company's current operating state without presenting them as report-period events.
+3. If the report also contains an "投资价值" section, avoid repeating market size, industry trend, investment thesis, founder halo, or "why invest" arguments. Convert only what is needed into operating-state language.
+4. Remove facts blocked by confidentiality, finance/capital-markets, negativity, or weak date support.
+5. Organize facts into a one-paragraph progression: company positioning or key operating fact, core product/technology/platform capability, applicable scenarios, current stage or validation progress, customer/market/ecosystem progress if any, then future action.
+6. Convert technical details into business meaning for non-specialist LP/investor readers, explaining or replacing English acronyms and specialized terms when needed.
+7. Check subject attribution before writing a claim: distinguish company achievements, founder/team prior experience, joint research, partner achievements, and planned milestones.
+8. Run a final quality check for period accuracy, sensitive disclosure, prohibited financial/capital information, hype language, jargon, long sentences, and sentence/punctuation continuity.
 
 ## Output Behavior
 
